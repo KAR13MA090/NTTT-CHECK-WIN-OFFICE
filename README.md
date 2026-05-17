@@ -64,7 +64,7 @@
 | Thông tin | Chi tiết |
 |-----------|----------|
 | Tên | **Nguyễn Trịnh Tuấn Tú (NTTT)** |
-| Thương hiệu | **GÓC NHÌN MÙ ĐEN** |
+| BIET DANH | **GÓC NHÌN MÙ ĐEN** |
 | Công cụ | Check Ban Quyền Win-Office · Làm Sạch Win-Office |
 
 > *"Tool được làm bởi NTTT × GÓC NHÌN MÙ ĐEN"*
