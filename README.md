@@ -51,9 +51,7 @@
 
 ---
 
-## ⚙️ Lưu ý chung
-
-- Các banner hiển thị trong script đã được **mã hoá bằng Base64 (PowerShell EncodedCommand)** để bảo vệ thương hiệu, tránh bị sao chép hoặc chỉnh sửa.
+## Lưu ý chung
 - Script không gửi dữ liệu ra ngoài, hoàn toàn chạy **offline**.
 - Không cần cài thêm phần mềm nào.
 
